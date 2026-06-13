@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plataforma de Inclusão Digital para Idosos - Tutoriais e Guias de Tecnologia">
+    <title>Inclusão Digital - Centro de Convivência da Terceira Idade</title>
+    <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="container">
+            <h1>Inclusão Digital para Idosos</h1>
+            <p class="subtitulo">Centro de Convivência da Terceira Idade - Sumaré/SP</p>
+        </div>
+    </header>
+
+    <!-- Menu de Navegação -->
+    <nav class="navegacao" role="navigation" aria-label="Menu principal">
+        <div class="container">
+            <ul class="menu">
+                <li><a href="#inicio" class="link-menu ativo">Início</a></li>
+                <li><a href="#tutoriais" class="link-menu">Tutoriais</a></li>
+                <li><a href="#sobre" class="link-menu">Sobre</a></li>
+                <li><a href="#contato" class="link-menu">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main class="conteudo">
+        <!-- Seção Inicial -->
+        <section id="inicio" class="secao secao-inicial">
+            <div class="container">
+                <h2>Bem-vindo!</h2>
+                <p class="texto-grande">
+                    Esta plataforma foi criada para ajudar você a aprender tecnologia de forma fácil e divertida.
+                </p>
+                <div class="cta-principal">
+                    <a href="#tutoriais" class="botao botao-grande">Começar os Tutoriais</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Tutoriais -->
+        <section id="tutoriais" class="secao">
+            <div class="container">
+                <h2>Tutoriais Disponíveis</h2>
+                <div class="filtros">
+                    <button class="botao-filtro ativo" data-filtro="todos">Todos</button>
+                    <button class="botao-filtro" data-filtro="basico">Básico</button>
+                    <button class="botao-filtro" data-filtro="intermediario">Intermediário</button>
+                </div>
+                <div id="lista-tutoriais" class="grade-tutoriais">
+                    <!-- Preenchido dinamicamente por JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal de Visualização de Tutorial -->
+        <section id="modal-tutorial" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-modal" hidden>
+            <div class="modal-conteudo">
+                <button class="botao-fechar" aria-label="Fechar">&times;</button>
+                <h3 id="titulo-modal"></h3>
+                <div class="nivel-dificuldade"></div>
+                <div id="corpo-modal"></div>
+                <div class="modal-acoes">
+                    <button class="botao" id="btn-marcar-completo">Marcar como Completo</button>
+                    <button class="botao botao-secundario" id="btn-fechar-modal">Fechar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="secao">
+            <div class="container">
+                <h2>Sobre Este Projeto</h2>
+                <div class="texto-sobre">
+                    <p>
+                        Este projeto é uma <strong>Atividade Extensionista</strong> desenvolvida para promover
+                        a inclusão digital de idosos do Centro de Convivência da Terceira Idade (CCTI) em Sumaré, SP.
+                    </p>
+                    <p>
+                        <strong>Objetivos:</strong>
+                    </p>
+                    <ul>
+                        <li>Proporcionar acesso a tutoriais e guias de tecnologia</li>
+                        <li>Reduzir o isolamento social através da conectividade</li>
+                        <li>Capacitar idosos para usar tecnologia de forma autônoma</li>
+                        <li>Respeitar as limitações e necessidades específicas</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Progresso -->
+        <section id="progresso" class="secao">
+            <div class="container">
+                <h2>Seu Progresso</h2>
+                <div class="progresso-container">
+                    <p>Tutoriais concluídos: <span id="contador-completos">0</span></p>
+                    <div class="barra-progresso">
+                        <div id="progresso-barra" class="progresso-preenchido" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="secao">
+            <div class="container">
+                <h2>Precisa de Ajuda?</h2>
+                <div class="formulario-contato">
+                    <p>
+                        Se tiver dúvidas ou dificuldades, nos informe para melhorarmos a plataforma.
+                    </p>
+                    <form id="form-contato" method="POST">
+                        <div class="grupo-formulario">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" name="nome" required aria-required="true">
+                        </div>
+                        <div class="grupo-formulario">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+                        <div class="grupo-formulario">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="botao">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <p>&copy; 2026 - Plataforma de Inclusão Digital | Centro de Convivência da Terceira Idade</p>
+            <p class="texto-pequeno">Desenvolvido com acessibilidade em mente - WCAG 2.1 Nível AA</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
