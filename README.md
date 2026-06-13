@@ -1,4 +1,4 @@
-# 🎓 Plataforma de Inclusão Digital para Idosos
+# 🎓 Plataforma Web para Inclusão Digital de Idosos: Ferramentas Interativas de Aprendizagem Tecnológica no Centro de Convivência da Terceira Idade
 
 **Atividade Extensionista II: Tecnologia Aplicada à Inclusão Digital**
 
@@ -8,10 +8,13 @@ Esta plataforma web foi desenvolvida para promover a **inclusão digital de idos
 
 ### 🎯 Objetivos Principais
 
-1. **Criar repositório central** de tutoriais e guias de inclusão digital
-2. **Acompanhar progresso** dos participantes em seu aprendizado
-3. **Aplicar presencialmente** no CCTI com oficinas e coleta de evidências
-4. **Validar acessibilidade** (WCAG 2.1 Nível AA) e usabilidade para idosos
+1. **Desenvolver plataforma web responsiva** (HTML5, CSS3, JavaScript vanilla) como repositório central de tutoriais e guias de inclusão digital adaptados às necessidades específicas de idosos.
+
+2. **Implementar sistema de rastreamento de progresso** (localStorage) para que cada participante possa acompanhar sua evolução de aprendizado com interface intuitiva e visual clara de conclusão de tutoriais.
+
+3. **Aplicar presencialmente** no CCTI de Sumaré/SP através de oficinas com público-alvo (idosos), coletando evidências (fotos, listas de presença, depoimentos) que comprovem efetividade e redução do isolamento social.
+
+4. **Validar critérios de acessibilidade** (WCAG 2.1 Nível AA) e usabilidade para usuários com possíveis limitações visuais, motoras ou cognitivas.
 
 ### 🌍 ODS Selecionados
 
